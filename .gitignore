@@ -1,0 +1,9 @@
+data/
+output/
+spark-warehouse/
+metastore_db/
+__pycache__/
+.venv/
+logs/
+derby.log
+classes/
